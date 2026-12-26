@@ -1,0 +1,5 @@
+main
+*.o
+*.txt
+*.dSYM/
+.DS_Store
